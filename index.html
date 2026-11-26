@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prabhat Kumar Choudhary | Software Developer</title>
+<meta name="description" content="B.Tech CSE student (2028) building network security tools and shipping open-source Python.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23161b22'/%3E%3Cpath d='M7 22l6-6 4 4 8-9' stroke='%237aa2f7' stroke-width='3' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0d1117;--panel:#161b22;--line:#262d37;--text:#e6edf3;--muted:#8d99a6;--blue:#7aa2f7;--amber:#f5a524;--r:10px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--text);font:400 16px/1.65 'IBM Plex Sans',system-ui,sans-serif}
+h1,h2,h3{font-family:'Bricolage Grotesque','IBM Plex Sans',sans-serif;line-height:1.15;margin:0}
+a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:4px}
+.wrap{max-width:960px;margin:0 auto;padding:0 22px}
+nav{position:sticky;top:0;z-index:5;background:rgba(13,17,23,.88);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:22px;align-items:center;height:54px;overflow-x:auto;white-space:nowrap}
+nav b{font-family:'Bricolage Grotesque',sans-serif;margin-right:auto;color:var(--text)}
+nav a{color:var(--muted);font-size:15px}nav a:hover,nav a.on{color:var(--text);text-decoration:none}
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+#net{position:absolute;inset:0;width:100%;height:100%;cursor:crosshair}
+.hero .wrap{position:relative;padding-top:96px;padding-bottom:84px;pointer-events:none}
+.hero a,.hero button{pointer-events:auto}
+h1{font-size:clamp(40px,8vw,76px);font-weight:800;letter-spacing:-.02em}
+.type{font-family:'Bricolage Grotesque',sans-serif;font-size:clamp(18px,3vw,26px);color:var(--blue);min-height:1.4em;margin:14px 0 10px}
+.type i{display:inline-block;width:2px;height:1em;background:var(--blue);vertical-align:-3px;margin-left:2px;animation:bl 1s steps(1) infinite}
+@keyframes bl{50%{opacity:0}}
+.lede{max-width:560px;color:var(--muted);margin:0 0 26px}
+.links{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border:1px solid var(--line);border-radius:var(--r);background:var(--panel);color:var(--text);font:500 15px 'IBM Plex Sans',sans-serif;cursor:pointer;transition:border-color .15s,transform .15s}
+.btn:hover{border-color:var(--blue);text-decoration:none;transform:translateY(-1px)}
+.btn.main{background:var(--blue);border-color:var(--blue);color:#0d1117}
+.hint{position:absolute;right:18px;bottom:12px;font-size:13px;color:var(--muted);pointer-events:none}
+.hint b{color:var(--amber);font-weight:500}
+section{padding:68px 0 10px}
+h2{font-size:clamp(26px,4vw,36px);margin-bottom:6px}
+.sub{color:var(--muted);margin:0 0 26px;max-width:600px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.chip{padding:5px 14px;border:1px solid var(--line);border-radius:99px;background:none;color:var(--muted);font:inherit;font-size:14px;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#0d1117}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:20px;display:flex;flex-direction:column;gap:10px}
+.card h3{font-size:20px}.card p{margin:0;color:var(--muted);font-size:15px}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{font-size:13px;color:var(--text);background:#1f2630;border-radius:6px;padding:2px 9px}
+.more{display:none;margin:0;padding-left:18px;color:var(--muted);font-size:15px}
+.card.open .more{display:block}
+.row{display:flex;gap:14px;margin-top:auto;align-items:center;flex-wrap:wrap}
+.row button{background:none;border:0;color:var(--blue);font:inherit;font-size:15px;cursor:pointer;padding:0}
+.status{font-size:13px;color:var(--amber)}
+.tl{border-left:2px solid var(--line);margin:0;padding:0 0 0 22px;list-style:none}
+.tl li{position:relative;padding-bottom:22px}
+.tl li:before{content:"";position:absolute;left:-29px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--muted)}
+.tl li.done:before{background:var(--blue);border-color:var(--blue)}
+.tl li.now:before{border-color:var(--amber);box-shadow:0 0 0 4px rgba(245,165,36,.2)}
+.tl h3{font-size:18px}.tl p{margin:2px 0 0;color:var(--muted);font-size:15px}
+.tl small{color:var(--muted)}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.skills h3{font-size:17px;margin-bottom:8px}
+.cert{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+footer{margin-top:70px;border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-size:14px}
+@media(max-width:560px){.hero .wrap{padding-top:64px;padding-bottom:70px}.hint{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.type i{animation:none}.btn{transition:none}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>Prabhat</b><a href="#projects">Projects</a><a href="#oss">Open source</a><a href="#public">Building in public</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></nav>
+
+<header class="hero">
+<canvas id="net" aria-hidden="true"></canvas>
+<div class="wrap">
+<h1>Prabhat Kumar Choudhary</h1>
+<div class="type" aria-live="polite"><span id="t"></span><i></i></div>
+<p class="lede">Third-year B.Tech CSE student at Galgotias University (batch 2028). I build network security tools, ship open-source Python, and look for SDE internships.</p>
+<div class="links">
+<a class="btn main" href="#projects">See my work</a>
+<a class="btn" href="Prabhat_Kumar_Choudhary_Resume_Updated.pdf" download>Download resume</a>
+<a class="btn" href="#contact">Get in touch</a>
+</div>
+</div>
+<div class="hint">Click the background to simulate an attack. <b>Amber</b> packets are flagged.</div>
+</header>
+
+<main class="wrap">
+<section id="projects">
+<h2>Projects</h2>
+<p class="sub">Pick a filter, then open a card for what I built and what I learned.</p>
+<div class="chips" id="chips" role="group" aria-label="Filter projects"></div>
+<div class="grid" id="pgrid"></div>
+</section>
+
+<section id="oss">
+<h2>Open-source contributions</h2>
+<p class="sub">Merged work in projects I don’t own, reviewed by their maintainers.</p>
+<div class="grid">
+<article class="card"><h3>raztint</h3><p>Zero-dependency Python library for ANSI terminal styling, published on PyPI.</p>
+<ul class="more" style="display:block"><li>Added 6 public functions for 24-bit True Color and 256-color output.</li><li>Wrote 24 pytest tests (suite grew from 128 to 152); all 17 CI checks passed.</li><li>Added example scripts, a tutorial and a README redesign after several PR reviews.</li></ul>
+<div class="row"><a href="https://github.com/razbuild/raztint/pull/13" target="_blank" rel="noopener">View pull request #13</a></div></article>
+<article class="card"><h3>modmail-dev/Modmail</h3><p>Discord support-ticket bot built with Python and discord.py.</p>
+<ul class="more" style="display:block"><li>Fixed a bug where a failed confirmation DM (discord.Forbidden) left a thread stuck in cache until restart.</li><li>Traced it to <code>ThreadManager.create()</code> and handled the error.</li></ul>
+<div class="row"><a href="https://github.com/modmail-dev/Modmail/pull/3447" target="_blank" rel="noopener">View pull request #3447</a></div></article>
+</div>
+</section>
+
+<section id="public">
+<h2>Building in public: FlowSentinel</h2>
+<p class="sub">Progress notes on my intrusion detection project. Newest first. <a href="https://github.com/13-Prabhat/flowsentinel" target="_blank" rel="noopener">Follow the repo</a>.</p>
+<ol class="tl" id="tl"></ol>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<p class="sub">&nbsp;</p>
+<div class="skills" id="sk"></div>
+<h3 style="margin:34px 0 12px;font-size:20px">Certification</h3>
+<div class="cert card" style="flex-direction:row"><div><h3 style="font-size:18px">Oracle Certified Foundations Associate: Agentic AI</h3><p>Oracle University, November 2026. Valid until November 2028.</p></div></div>
+</section>
+
+<section id="contact">
+<h2>Let’s talk</h2>
+<p class="sub">I’m looking for a Software Development Engineer internship. Email is the fastest way to reach me.</p>
+<div class="links">
+<button class="btn main" id="mail" type="button">prabhatkumarchoudhary13055@gmail.com</button>
+<a class="btn" href="https://www.linkedin.com/in/prabhat-kumar-choudhary/" target="_blank" rel="noopener">LinkedIn</a>
+<a class="btn" href="https://github.com/13-Prabhat" target="_blank" rel="noopener">GitHub</a>
+<a class="btn" href="https://codolio.com/profile/prabhatchoudhary" target="_blank" rel="noopener">Codolio</a>
+</div>
+<p id="copied" class="status" role="status" style="min-height:1.5em;margin-top:10px"></p>
+</section>
+</main>
+<footer><div class="wrap">© <span id="yr"></span> Prabhat Kumar Choudhary</div></footer>
+
+<script>
+/* ---- EDIT HERE: your content ---- */
+const projects=[
+{n:'FlowSentinel',d:'Explainable network intrusion detection from flow metadata, in development.',tags:['Python','Scapy','ML'],cat:['Python','Security'],s:'In development',link:'https://github.com/13-Prabhat/flowsentinel',more:['Detects attacks from packet size, timing and direction using transparent rules plus ML, and explains each alert.','Parses Ethernet, IPv4, TCP, UDP and ICMP with Scapy.','Planned: port-scan, SYN-flood and brute-force detectors, Isolation Forest and Random Forest models, FastAPI dashboard.']},
+{n:'E-Commerce Customer Behavior Analysis',d:'Customer segmentation on the UCI Online Retail dataset.',tags:['Python','scikit-learn','Streamlit'],cat:['Python','Data'],link:'https://github.com/13-Prabhat/E-commerce-Customer-Behavior-Analysis-Segmentation',more:['Used RFM analysis and K-Means (Elbow Method, Silhouette Score) to find groups like Champions, At Risk and Hibernating.','Built an interactive Streamlit dashboard to explore segments and retail metrics.']},
+{n:'Smart Dine QR',d:'QR-code digital menu and ordering for college canteens.',tags:['Java'],cat:['Java'],link:'https://github.com/13-Prabhat/SmartDineQR',more:['Menu, ordering and order tracking in one flow.','Replaces manual order entry in canteens.']}
+];
+/* newest first. status: done | now | plan */
+const log=[
+{st:'now',t:'Detection rules and ML models',d:'Next up: port-scan, SYN-flood and brute-force detectors, then Isolation Forest and Random Forest.',w:'Planned'},
+{st:'done',t:'Packet parsing and project foundations',d:'Ethernet, IPv4, TCP, UDP and ICMP parsing with Scapy. Pre-commit set up, plus architecture, roadmap and requirements-traceability docs.',w:'Done'},
+{st:'done',t:'Project started',d:'Created the repository with a plan to commit regularly for four months and build in public.',w:'October 2026'}
+];
+const skills={Languages:['Python','Java','C','C++','JavaScript','Bash','HTML','CSS'],'Tools':['Git','GitHub','VS Code','Eclipse','pytest','ruff','pre-commit'],'Libraries':['Scapy','scikit-learn','pandas','Streamlit'],'Concepts':['OOP','Data Structures & Algorithms','Debugging','Unit Testing','Open-Source Collaboration']};
+const roles=['Software developer','Open-source contributor','Network security builder'];
+/* ---- end of content ---- */
+
+const $=s=>document.querySelector(s),esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+$('#yr').textContent=new Date().getFullYear();
+// typing effect
+const T=$('#t'),rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+if(rm){T.textContent=roles[0]}else{let r=0,c=0,del=false;(function tick(){const w=roles[r];T.textContent=w.slice(0,c);if(!del&&c===w.length){del=true;return setTimeout(tick,1600)}if(del&&c===0){del=false;r=(r+1)%roles.length}c+=del?-1:1;setTimeout(tick,del?35:70)})()}
+// projects
+const cats=['All',...new Set(projects.flatMap(p=>p.cat))];
+function drawP(f){$('#pgrid').innerHTML=projects.filter(p=>f==='All'||p.cat.includes(f)).map((p,i)=>`<article class="card"><h3>${esc(p.n)}</h3>${p.s?`<span class="status">${p.s}</span>`:''}<p>${esc(p.d)}</p><div class="tags">${p.tags.map(t=>`<span>${t}</span>`).join('')}</div><ul class="more">${p.more.map(m=>`<li>${esc(m)}</li>`).join('')}</ul><div class="row"><button type="button" aria-expanded="false">Show details</button><a href="${p.link}" target="_blank" rel="noopener">View on GitHub</a></div></article>`).join('')}
+$('#chips').innerHTML=cats.map((c,i)=>`<button class="chip" type="button" aria-pressed="${i===0}">${c}</button>`).join('');
+$('#chips').onclick=e=>{const b=e.target.closest('.chip');if(!b)return;document.querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed',x===b));drawP(b.textContent)};
+$('#pgrid').onclick=e=>{const b=e.target.closest('.row button');if(!b)return;const c=b.closest('.card'),o=c.classList.toggle('open');b.textContent=o?'Hide details':'Show details';b.setAttribute('aria-expanded',o)};
+drawP('All');
+// timeline + skills
+$('#tl').innerHTML=log.map(l=>`<li class="${l.st}"><h3>${esc(l.t)}</h3><small>${esc(l.w)}</small><p>${esc(l.d)}</p></li>`).join('');
+$('#sk').innerHTML=Object.entries(skills).map(([k,v])=>`<div><h3>${k}</h3><div class="tags">${v.map(x=>`<span>${esc(x)}</span>`).join('')}</div></div>`).join('');
+// copy email
+$('#mail').onclick=async()=>{const m='prabhatkumarchoudhary13055@gmail.com';try{await navigator.clipboard.writeText(m);$('#copied').textContent='Email copied to clipboard.'}catch(e){location.href='mailto:'+m}};
+// active nav link
+const links=[...document.querySelectorAll('nav a')];
+document.querySelectorAll('section').forEach(s=>new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.hash==='#'+s.id))}),{rootMargin:'-45% 0px -50% 0px'}).observe(s));
+// packet-flow hero: normal packets drift left to right; click injects flagged (amber) bursts
+const cv=$('#net'),x=cv.getContext('2d');let W,H,P=[],lanes=6,dpr=Math.min(devicePixelRatio||1,2);
+function size(){const b=cv.getBoundingClientRect();W=b.width;H=b.height;cv.width=W*dpr;cv.height=H*dpr;x.setTransform(dpr,0,0,dpr,0,0)}
+function spawn(y,flag){P.push({x:-10,y:y??(H*(.12+.76*(Math.floor(Math.random()*lanes)/(lanes-1)))),v:.8+Math.random()*1.6,f:!!flag,life:0})}
+function frame(){x.clearRect(0,0,W,H);x.lineWidth=1;x.strokeStyle='rgba(38,45,55,.7)';for(let i=0;i<lanes;i++){const y=H*(.12+.76*i/(lanes-1));x.beginPath();x.moveTo(0,y);x.lineTo(W,y);x.stroke()}
+if(!rm&&Math.random()<.12)spawn(null,Math.random()<.04);
+P=P.filter(p=>p.x<W+20);for(const p of P){p.x+=p.v*(p.f?1.4:1);p.life++;x.fillStyle=p.f?'#f5a524':'rgba(122,162,247,.75)';x.shadowColor=p.f?'#f5a524':'transparent';x.shadowBlur=p.f?10:0;x.fillRect(p.x,p.y-2.5,p.f?14:8,5)}
+x.shadowBlur=0;if(!rm)requestAnimationFrame(frame)}
+cv.parentElement.addEventListener('click',e=>{if(e.target.closest('a,button'))return;const b=cv.getBoundingClientRect(),y=e.clientY-b.top;for(let i=0;i<10;i++)setTimeout(()=>{P.push({x:-10-i*6,y:y+(Math.random()-.5)*20,v:2+Math.random()*2,f:true,life:0})},i*40);if(rm)frame()});
+addEventListener('resize',size);size();for(let i=0;i<40;i++){spawn();P[P.length-1].x=Math.random()*W}frame();
+</script>
+</body>
+</html>
